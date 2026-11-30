@@ -1,0 +1,13 @@
+Date,Units_Sold,Unit_Price,Category,Region
+2026-01-05,10,100,Electronics,North
+2026-01-10,15,200,Clothing,South
+2026-01-15,20,150,Food,East
+2026-02-05,12,100,Electronics,West
+2026-02-10,18,200,Clothing,North
+2026-02-15,25,150,Food,South
+2026-03-05,14,100,Electronics,East
+2026-03-10,22,200,Clothing,West
+2026-03-15,30,150,Food,North
+2026-04-05,16,100,Electronics,South
+2026-04-10,24,200,Clothing,East
+2026-04-15,35,150,Food,West
