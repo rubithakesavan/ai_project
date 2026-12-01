@@ -1,0 +1,4 @@
+Prompt_ID,Task,Weak_Prompt,Improved_Prompt
+1,Email Writing,Write an email,Act as a manager. Draft a formal email to students explaining the college project submission deadline in under 100 words.
+2,Study Help,Explain Python,You are a teacher. Explain Python programming to a student using five bullet points and one example.
+3,Report Writing,Write a report,Act as a project guide. Draft a project report summary in a table with three key points.

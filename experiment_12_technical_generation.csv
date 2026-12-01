@@ -1,0 +1,6 @@
+Task_ID,Topic,Audience,Task_Description,Requirements
+TASK1,CSV Data Analysis,Students,Calculate the average of a CSV column,Read CSV and calculate numeric average
+TASK2,Temperature Conversion,Beginners,Convert Celsius to Fahrenheit,Accept numeric temperature
+TASK3,Password Validation,Developers,Validate password strength,"Check length, uppercase, lowercase, digit and special character"
+TASK4,List Statistics,Students,"Find minimum, maximum and range","Calculate minimum, maximum and range"
+TASK5,Text Analysis,Researchers,Analyze words in a text,Count total and unique words

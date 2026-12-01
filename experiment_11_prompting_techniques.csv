@@ -1,0 +1,5 @@
+Example_ID,Role,Task,Input_Text,Technique,Example_Input,Example_Output
+1,Customer Service Manager,Perform sentiment analysis,The service was excellent and helpful,Zero-Shot,,
+2,Teacher,Perform sentiment analysis,The product is poor and slow,One-Shot,Excellent service,Positive
+3,Project Guide,Rewrite the project message,Please send the project report,Few-Shot,,
+4,Support Manager,Classify the priority,The service is unavailable,Zero-Shot,,

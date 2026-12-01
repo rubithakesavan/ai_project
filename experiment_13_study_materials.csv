@@ -1,0 +1,6 @@
+Topic,Concept,Explanation,Keywords,Quiz_Question,Difficulty,Answer
+Python Programming,Python Basics,Python is a high-level programming language used for developing applications.,python programming variables loops functions,What is Python?,Easy,Python is a high-level programming language.
+Data Science,Pandas Library,Pandas is a Python library used for data manipulation and analysis.,data science pandas dataframe analysis,What is Pandas used for?,Medium,Pandas is used for data manipulation and analysis.
+Machine Learning,Supervised Learning,Supervised learning trains models using labeled datasets.,machine learning supervised training dataset,What is supervised learning?,Medium,Supervised learning uses labeled training data.
+Database,SQL Queries,"SQL is used to store, retrieve and manage data in databases.",database sql query tables records,What is SQL?,Easy,SQL is a language used to manage databases.
+Artificial Intelligence,Neural Networks,Neural networks are computing models inspired by the human brain.,artificial intelligence neural networks deep learning,What is a neural network?,Hard,A neural network is a model inspired by the human brain.
